@@ -45,7 +45,7 @@ https://edge-rs-01.maksnet.tv/cubesanewz-secure/smil:cubesanewz-secure.smil/play
 http://stream.apa.tv/apastream/index.m3u8
 #EXTINF:-1 tvg-id="ARB24.az@SD",ARB 24
 https://operativmm.az/tvs/arb24/stream/index.m3u8
-#EXTINF:-1 tvg-id="ARB24.az@HD",ARB 24 HD [Geo-blocked]
+#EXTINF:-1 tvg-id="ARB24.az@SD",ARB 24 HD [Geo-blocked]
 http://185.32.44.154/arb24/index.m3u8
 #EXTINF:-1 tvg-id="ARBGunesh.az@HD",ARB Gunesh [Geo-blocked]
 http://185.118.50.218/arbgunesh/video.m3u8
@@ -57,7 +57,7 @@ https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/mai
 #EXTVLCOPT:http-referrer=https://tvstream.az/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 https://az.tvstream.az/hls/stream9/index.m3u8
-#EXTINF:-1 tvg-id="AzTV.az@HD",Az TV HD [Geo-blocked]
+#EXTINF:-1 tvg-id="AzTV.az@SD",Az TV HD [Geo-blocked]
 http://185.32.44.154/aztv/index.m3u8
 #EXTINF:-1 tvg-id="AzadTV.az@HD",Azad TV HD
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
@@ -67,7 +67,7 @@ https://live.livestreamtv.ca/azstar/amlst:azstar/playlist.m3u8
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
 #EXTINF:-1 tvg-id="BalacanTV.az@SD",Balacan TV
 https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8
-#EXTINF:-1 tvg-id="CBC.az@HD",CBC [Geo-blocked]
+#EXTINF:-1 tvg-id="CBC.az@SD",CBC [Geo-blocked]
 http://185.118.50.218/cbc/video.m3u8
 #EXTINF:-1 tvg-id="DigiNetCinema.az@SD",DigiNet Cinema [Geo-blocked]
 https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
